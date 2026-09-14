@@ -7,6 +7,7 @@
 [![Paper](https://img.shields.io/badge/arXiv-2605.17672-b31b1b.svg)](https://arxiv.org/abs/2605.17672)
 [![Model](https://img.shields.io/badge/🤗-Redundancy%20Detector-yellow.svg)](https://huggingface.co/ZhishanQ/qwen3-embedding-redundancy-detector-0.6B)
 [![Dataset](https://img.shields.io/badge/🤗-RD%20Training%20Data-yellow.svg)](https://huggingface.co/datasets/ZhishanQ/puma-rd-training-data)
+[![Generic badge](https://img.shields.io/badge/WeChat-机器之心-green.svg?logo=wechat)](https://mp.weixin.qq.com/s/MZvT2wWKZkQjaoK_vgkg5A)
 
 </div>
 
